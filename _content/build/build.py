@@ -509,7 +509,7 @@ TOPICS = [
       'siksin-tteut', 'sanggwan-tteut', 'pyeonjae-tteut', 'bigyeon-tteut', 'geopjae-tteut', 'jeongjae-tteut', 'pyeongwan-tteut', 'jeongin-tteut', 'pyeonin-tteut']),
     ('match', '궁합과 띠',
      '두 사람의 글자를 함께 보는 궁합, 그리고 띠가 언제 바뀌는지를 다룹니다.',
-     ['ohaeng-gunghap', 'ttigunghap-pyo', '2027nyeon-tti-samjae']),
+     ['ohaeng-gunghap', 'ttigunghap-pyo', '2027nyeon-tti-samjae', '2027-sinnyeon-unse']),
     ('etc', '그 밖의 계산', '사주 밖에서 직접 만든 계산기를 뜯어본 글입니다.', ['ki-yeonbong']),
 ]
 
