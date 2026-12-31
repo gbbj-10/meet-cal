@@ -152,14 +152,16 @@ function getMonthPillar(solarInfo, yearGanIndex) {
   return { gan: GAN[ganIndex], zhi: ZHI[zhiIndex], ganIndex, zhiIndex };
 }
 
-/** 일주(日柱) 계산 — 1900-01-31을 갑자일(index 0)로 두는 기준일법
+/** 일주(日柱) 계산 — 1900-02-20을 갑자일(index 0)로 두는 기준일법
+ *  (2026-12-31 고침: 예전 기준 1900-01-31 은 실제 갑진일이라 일지가 4칸 어긋났다.
+ *   확인 2000-01-01 무오·1949-01-10 경자 — 율리우스 적일 (JDN+49) mod 60 과 같음)
  *  달력 날짜만 UTC 로 환산해서 뺀다. `new Date(1900,0,31)` 을 그대로 쓰면
  *  한국 표준시가 1908년 이전에 +08:27:52(지방평시)였던 탓에 32분이 모자라
  *  Math.floor 가 하루를 깎아 일주가 하루씩 밀린다. (2026-09-19 확인) */
 function getDayPillar(date) {
   const diffDays = Math.round(
     (Date.UTC(date.getFullYear(), date.getMonth(), date.getDate())
-     - Date.UTC(1900, 0, 31)) / 86400000);
+     - Date.UTC(1900, 1, 20)) / 86400000);
   const ganIndex = mod(diffDays, 10);
   const zhiIndex = mod(diffDays, 12);
   return { gan: GAN[ganIndex], zhi: ZHI[zhiIndex], ganIndex, zhiIndex };
