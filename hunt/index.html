@@ -590,7 +590,7 @@ function kstToday(){
   return new Date(k.getFullYear(),k.getMonth(),k.getDate());
 }
 function dayPillar(d){
-  var n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(1900,0,31))/86400000);
+  var n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(1900,1,20))/86400000);
   var g=DGAN[((n%10)+10)%10], z=DZHI[((n%12)+12)%12];
   return {gan:g, zhi:z, els:[DGANEL[g],DZHIEL[z]]};
 }
