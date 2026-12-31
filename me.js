@@ -88,7 +88,7 @@
       var GH = { 갑: '甲', 을: '乙', 병: '丙', 정: '丁', 무: '戊', 기: '己', 경: '庚', 신: '辛', 임: '壬', 계: '癸' };
       var ZH = { 자: '子', 축: '丑', 인: '寅', 묘: '卯', 진: '辰', 사: '巳', 오: '午', 미: '未', 신: '申', 유: '酉', 술: '戌', 해: '亥' };
       var t = new Date(), k = new Date(t.getTime() + t.getTimezoneOffset() * 60000 + 9 * 3600000);
-      var n = Math.round((Date.UTC(k.getFullYear(), k.getMonth(), k.getDate()) - Date.UTC(1900, 0, 31)) / 86400000);
+      var n = Math.round((Date.UTC(k.getFullYear(), k.getMonth(), k.getDate()) - Date.UTC(1900, 1, 20)) / 86400000);
       var g = G[((n % 10) + 10) % 10], z = Z[((n % 12) + 12) % 12];
       return { gan: g, zhi: z, ganHj: GH[g], zhiHj: ZH[z], els: [GE[g], ZE[z]] };
     },
